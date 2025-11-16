@@ -1,0 +1,3 @@
+- Build: `podman run --platform linux/arm64 --rm -v $PWD:/m68k -t registry.gitlab.com/doragasu/docker-sgdk:v2.00`
+- Clean: `podman run --platform linux/arm64 --rm -v $PWD:/m68k -t registry.gitlab.com/doragasu/docker-sgdk:v2.00 clean`
+- Run: `~/Documents/GenesisDevelopment/blastem-osx-0.6.2/blastem rom.bin`
